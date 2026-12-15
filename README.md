@@ -96,18 +96,6 @@ Which products and regions earn revenue but need profitability improvement?
 
 ![Profitability Analysis](4.1_Powerbi_Screenshot/Page_05_Profitability_Analysis.png)
 
-## Key KPIs
-
-| KPI | Value |
-|-----|-------|
-| Total Sales | [add value] |
-| Total Profit | [add value] |
-| Total Transactions | [add value] |
-| Total Quantity Sold | [add value] |
-| Overall Profit Margin | [add value]% |
-| Average Transaction Value | [add value] |
-
-> Overall profit margin = Total Profit / Total Sales x 100
 
 ## Key Insights
 
